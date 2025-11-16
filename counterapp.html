@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+    <body>
+                <div class="counter-box">
+<h1>Counter: <span id="count">0</span></h1>
+<button id="increase">Increase</button>
+<button id="decrease">Decrease</button>
+<button id="reset">Reset</button>
+</div>
+
+
+<script>
+let count = 0;
+const countDisplay = document.getElementById('count');
+
+
+document.getElementById('increase').onclick = function() {
+count++;
+countDisplay.textContent = count;
+};
+
+
+document.getElementById('decrease').onclick = function() {
+count--;
+countDisplay.textContent = count;
+};
+
+
+document.getElementById('reset').onclick = function() {
+count = 0;
+countDisplay.textContent = count;
+};
+</script>
+        </div>
+    </body>
+</html>
